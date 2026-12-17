@@ -1,0 +1,144 @@
+run_name: piloto_v4_mask_cv/pliegue2
+seed: 0
+paths:
+  raw_dir: data/raw
+  manifest: data/manifest.csv
+  tomatoes: data/tomatoes.csv
+  crops_dir: data/crops
+  public_dir: data/public
+  outputs_dir: outputs
+data:
+  classes:
+  - optima
+  - usar_pronto
+  capture_interval_h: 24
+  tolerance_h: 2
+  capture_index: ronda
+  single_view: true
+  require_entry: false
+  window: 2
+  horizon: 1
+  censored_strategy: mask
+  split:
+    train: 0.7
+    val: 0.15
+    test: 0.15
+  class_map:
+    uso_prioritario: usar_pronto
+    no_apta: usar_pronto
+segment:
+  method: saturation
+  sam3_weights: weights/sam3.pt
+  yolo_weights: weights/tomato_yolo_seg.pt
+  text_prompt: tomato
+  margin: 0.1
+  background: gray
+  image_size: 224
+backbone:
+  name: efficientnet_b0
+  pretrained: true
+  tomato_checkpoint: weights/backbone_tomato.pt
+  feat_dim: 1280
+  trainable_blocks: 2
+  finetune:
+    lr: 0.0001
+    batch_size: 32
+    max_epochs: 30
+    patience: 6
+public_pretrain:
+  lr: 0.0001
+  batch_size: 32
+  max_epochs: 15
+  patience: 4
+  val_fraction: 0.15
+temporal:
+  fusion_dim: 128
+  gru_hidden: 64
+  gru_layers: 1
+  dropout: 0.3
+train:
+  models:
+  - M0
+  - M1
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  batch_size: 16
+  max_epochs: 50
+  patience: 10
+  lr_backbone: 0.0001
+  lr_head: 0.001
+  lambda_reg: 1.0
+  class_weighted_ce: true
+  freeze_backbone: true
+  num_workers: 4
+  amp: true
+eval:
+  bootstrap_iters: 10000
+  ci: 0.95
+  revisar:
+    umbral: 0.65
+    umbrales:
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    - 0.75
+    cobertura_min: 0.5
+fefo:
+  enabled: false
+ingest:
+  entrada_dir: data/entrada
+  work_dir: data/organizacion
+  labeling_dir: data/etiquetado
+  views_order:
+  - A
+  - B
+  id_prefix: T
+  id_digits: 3
+  dayfirst: true
+  desde: null
+  compressed_max_side: 1600
+  thumb_size: 200
+  label_seed: 0
+  label_hide_ink: true
+relabel:
+  repeticion: 0.15
+  distancia_min: 40
+  madurez_uso_prioritario: 4
+  semilla: 7
+  color:
+    a_color: 5.0
+    hue_rojo: 50.0
+    frac_color_min: 0.6
+    frac_rojo_firme: 0.7
+  defecto:
+    leve: 0.6
+    grave: 0.95
+digits:
+  weights: weights/digitos.pt
+  mnist_dir: data/public/mnist
+  umbral: 0.8
+  max_numero: 999
+eda:
+  min_class_fraction: 0.1
+  min_kappa: 0.61
+  max_excluded_fraction: 0.2
+  target_tomatoes: 85
+  target_images: 1200
+  gallery_trajectories: 3
+  gallery_per_class: 6
+  public_class_map: {}
+  dpi: 300
+calidad:
+  backbone: vit_base_patch14_dinov2.lvd142m
+  size: 448
+  crops_dir: data/crops448
+  C: 0.003
+  umbral: 0.7
+  weights: weights/calidad.joblib
+  out_dir: outputs/calidad

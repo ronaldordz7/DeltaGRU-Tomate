@@ -1,0 +1,32 @@
+# Entorno
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos: solo se versionan manifiestos, etiquetas y plantillas (nunca fotografías)
+data/*
+!data/README.md
+!data/manifest.csv
+!data/tomatoes.csv
+!data/plantillas/
+!data/etiquetado/
+data/etiquetado/*
+!data/etiquetado/*.csv
+!data/etiquetado/*.json
+*.jpg
+*.jpeg
+*.zip
+
+# Resultados nuevos y pesos de modelos (solo se versiona el extractor)
+outputs/
+*.pt
+*.pth
+*.safetensors
+!weights/backbone_tomato.pt
+
+# Sistema
+*:Zone.Identifier
+.DS_Store
+Thumbs.db

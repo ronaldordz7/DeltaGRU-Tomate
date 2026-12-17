@@ -1,0 +1,10 @@
+{
+  "imagenet": {
+    "f1_macro": 0.7493734335839599,
+    "accuracy": 0.75
+  },
+  "tomate_publico": {
+    "f1_macro": 0.7206349206349206,
+    "accuracy": 0.725
+  }
+}

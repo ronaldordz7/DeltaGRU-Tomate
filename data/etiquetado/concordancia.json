@@ -1,0 +1,20 @@
+{
+  "capturas": 224,
+  "etiquetadas_ev1": 224,
+  "etiquetadas_ev2": 0,
+  "etiquetadas_por_ambos": 0,
+  "acuerdo": NaN,
+  "kappa": NaN,
+  "kappa_ponderado": NaN,
+  "interpretacion": "no calculable (un solo evaluador)",
+  "excluidas": 19,
+  "distribucion_ev1": {
+    "optima": 96,
+    "uso_prioritario": 72,
+    "no_apta": 37,
+    "excluir": 19
+  },
+  "desacuerdos": "data/etiquetado/desacuerdos.csv",
+  "desacuerdos_sin_consenso": 0,
+  "respaldo_manifest": "data/organizacion/respaldos/manifest_20261217-004632.csv"
+}

@@ -1,0 +1,19 @@
+{
+  "hypothesis_test": {
+    "comparison": "M1 - M0",
+    "delta_f1_macro": 0.026953781512605045,
+    "ci_level": 0.95,
+    "ci_low": -0.007499999999999995,
+    "ci_high": 0.0822077922077922,
+    "p_one_sided": 0.10748925107489252,
+    "n_tomatoes": 9,
+    "n_seeds": 5,
+    "n_iter": 10000,
+    "supports_h1": false
+  },
+  "inter_rater": {
+    "kappa": null,
+    "kappa_quadratic": null,
+    "n": 0
+  }
+}

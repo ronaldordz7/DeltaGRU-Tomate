@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si usas este código o estos resultados, cita la tesis así:"
+title: "DeltaGRU-Tomate: modelo temporal basado en cambios visuales longitudinales para predecir la calidad externa del tomate"
+type: software
+authors:
+  - family-names: "Fernandez Muguerza"
+    given-names: "Andy Lee"
+  - family-names: "Rodriguez Acevedo"
+    given-names: "Emerson Ronaldo"
+repository-code: "https://github.com/ronaldordz7/DeltaGRU-Tomate"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-17"
+keywords: ["tomate", "calidad externa", "visión artificial", "EfficientNet-B0", "GRU", "series temporales"]
+preferred-citation:
+  type: thesis
+  title: "Modelo temporal basado en cambios visuales longitudinales para predecir la calidad externa del tomate en el restaurante Los Betos, 2026"
+  authors:
+    - family-names: "Fernandez Muguerza"
+      given-names: "Andy Lee"
+    - family-names: "Rodriguez Acevedo"
+      given-names: "Emerson Ronaldo"
+  institution:
+    name: "Universidad Privada Antenor Orrego"
+  year: 2026

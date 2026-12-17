@@ -1,0 +1,14 @@
+{
+  "train": {
+    "tomates": 48,
+    "muestras": 30
+  },
+  "val": {
+    "tomates": 16,
+    "muestras": 9
+  },
+  "test": {
+    "tomates": 16,
+    "muestras": 10
+  }
+}

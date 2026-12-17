@@ -1,0 +1,31 @@
+{
+  "metodo": "automatico (w_auto=0.5)",
+  "revision": {
+    "contradictorio": {
+      "tomates": 26,
+      "capturas_revisadas": 70,
+      "cambia_madurez": 15,
+      "cambia_defecto": 17,
+      "cambia_clase": 17,
+      "excluidas": 0,
+      "siguen_contradictorios": 0
+    },
+    "control": {
+      "tomates": 10,
+      "capturas_revisadas": 0,
+      "cambia_madurez": 0,
+      "cambia_defecto": 0,
+      "cambia_clase": 0,
+      "excluidas": 0,
+      "siguen_contradictorios": 0
+    }
+  },
+  "contradictorios_en_todo_el_lote": 0,
+  "csv_combinado": "data/etiquetado/reetiquetado_ev1_secuencias.csv",
+  "reetiquetado": {
+    "optima": 96,
+    "uso_prioritario": 72,
+    "no_apta": 37,
+    "excluir": 19
+  }
+}

@@ -1,0 +1,27 @@
+# Prueba de extremo a extremo con el dataset sintético (tomate synthetic).
+# Hereda todo de default.yaml y cambia solo lo necesario.
+run_name: synthetic
+
+paths:
+  raw_dir: data/synthetic/raw
+  manifest: data/synthetic/manifest.csv
+  tomatoes: data/synthetic/tomatoes.csv
+  crops_dir: data/synthetic/crops
+
+segment:
+  method: saturation        # fondo neutro: no hace falta SAM 3 para los sintéticos
+
+backbone:
+  finetune:
+    max_epochs: 5
+    patience: 3
+
+train:
+  max_epochs: 40
+  patience: 10
+
+eval:
+  bootstrap_iters: 2000
+
+eda:
+  target_tomatoes: 60       # el sintético genera 60 tomates por defecto

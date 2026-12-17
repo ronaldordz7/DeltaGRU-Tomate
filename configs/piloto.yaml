@@ -1,0 +1,43 @@
+# Lote piloto (rondas del 12, 14 y 16 de diciembre de 2026). Hereda todo de default.yaml.
+#   tomate validate --config configs/piloto.yaml
+#   tomate run      --config configs/piloto.yaml
+# Desvíos respecto del protocolo (deben declararse; los resultados son de un PILOTO, no de la tesis):
+#   - Las fotos no traen la hora de captura: k es el número de ronda, no round(h/24).
+#     Las rondas no están separadas por 24 h exactas (falta una ronda entre la 2.ª y la 3.ª).
+#   - Ventana de 2 capturas (k−1, k) para predecir la siguiente: 1 muestra por tomate.
+#   - Una captura con una sola vista usa esa vista para A y B.
+#   - Un solo evaluador etiquetó (sin κ entre evaluadores).
+#   - Dos clases para la categoría: óptima / usar pronto (uso prioritario + no apta).
+#   - Días restantes (MAE, OE4): se miden hasta la primera captura «no apta», que se guarda antes
+#     de agrupar las clases (columna `unfit`). La unidad es la RONDA, no el día: las rondas no
+#     están separadas por 24 h. Solo hay días observados para los tomates que llegan a «no apta»
+#     (14 de 49); los censurados NO se estiman (censored_strategy: mask). Se probaron las dos opciones
+#     (piloto_v4_cv = estimate, piloto_v4_mask_cv = mask) y se eligió mask DESPUÉS de ver ambas: con
+#     3 rondas la mediana de estimación sale de muy pocos tomates y el ruido empeora la categoría.
+#   - Sin registro de la rotación real del restaurante no hay simulación FEFO (OE5).
+run_name: piloto
+
+data:
+  classes: [optima, usar_pronto]
+  class_map: { uso_prioritario: usar_pronto, no_apta: usar_pronto }
+  capture_index: ronda
+  single_view: true
+  require_entry: false      # tomate sin ingreso válido (imagen excluida): advertencia; no aporta muestras a M1
+  window: 2                 # dos rondas observadas -> predicción de la 3.ª
+  horizon: 1
+  censored_strategy: mask   # días restantes solo de los tomates que llegaron a «no apta» (ver encabezado)
+
+segment:
+  method: saturation        # tomate rojo sobre papel blanco; no hay pesos de SAM 3 en weights/
+
+fefo:
+  enabled: false
+
+calidad:                                  # clasificador de la calidad ACTUAL (quality.py, docs/08)
+  backbone: vit_base_patch14_dinov2.lvd142m
+  size: 448
+  crops_dir: data/crops448                # tomate segment --set segment.image_size=448 paths.crops_dir=data/crops448
+  C: 0.003
+  umbral: 0.7                             # por debajo de esta confianza la salida es «revisar»
+  weights: weights/calidad.joblib
+  out_dir: outputs/calidad

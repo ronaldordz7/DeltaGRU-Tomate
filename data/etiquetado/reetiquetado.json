@@ -1,0 +1,36 @@
+{
+  "capturas_etiquetadas": 224,
+  "distribucion": {
+    "optima": 96,
+    "uso_prioritario": 72,
+    "no_apta": 37,
+    "excluir": 19
+  },
+  "madurez": {
+    "2": 46,
+    "3": 157,
+    "4": 2
+  },
+  "defecto": {
+    "0": 96,
+    "1": 72,
+    "2": 37
+  },
+  "intra_evaluador": {
+    "repeticiones": 34,
+    "kappa_clase": 0.4925373134328358,
+    "kappa_madurez_ponderado": 0.5652173913043479,
+    "kappa_defecto_ponderado": 0.7142857142857143,
+    "acuerdo_clase": 0.6764705882352942,
+    "interpretacion": "moderada"
+  },
+  "acuerdo_con_sugerencias": {
+    "con_sugerencia_igual_madurez": 0.926829268292683,
+    "con_sugerencia_igual_defecto": 0.6048780487804878
+  },
+  "manifiesto": {
+    "etiquetadas_ev1": 224,
+    "excluidas": 19,
+    "respaldo_manifest": "data/organizacion/respaldos/manifest_20261217-004632.csv"
+  }
+}

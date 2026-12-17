@@ -1,0 +1,795 @@
+{
+  "evaluador": "ev1",
+  "tomates": [
+    {
+      "tomate_id": "T039",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 2",
+        "madurez baja en la ronda 3",
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "B341C3",
+        "F702B6",
+        "EB6712"
+      ]
+    },
+    {
+      "tomate_id": "T007",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 2"
+      ],
+      "codigos": [
+        "802845",
+        "D421A6",
+        "5FEBC4"
+      ]
+    },
+    {
+      "tomate_id": "T003",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "A34665",
+        "7FABE1",
+        "8A2589"
+      ]
+    },
+    {
+      "tomate_id": "T080",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "0DEE24",
+        "35B87C"
+      ]
+    },
+    {
+      "tomate_id": "T074",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "B26FC1",
+        "5F2F4D"
+      ]
+    },
+    {
+      "tomate_id": "T048",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 2",
+        "madurez baja en la ronda 3",
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "E74513",
+        "1CA59D",
+        "897E23"
+      ]
+    },
+    {
+      "tomate_id": "T061",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3",
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "7251CB",
+        "C660E0",
+        "F6DB54"
+      ]
+    },
+    {
+      "tomate_id": "T004",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "91A373",
+        "EE6FFC",
+        "675B8D"
+      ]
+    },
+    {
+      "tomate_id": "T078",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 2"
+      ],
+      "codigos": [
+        "5B97FA",
+        "4848B6",
+        "FA7CB3"
+      ]
+    },
+    {
+      "tomate_id": "T028",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "69F59F",
+        "D5915F",
+        "E7BEC8"
+      ]
+    },
+    {
+      "tomate_id": "T067",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "EC6E49",
+        "2C6E66"
+      ]
+    },
+    {
+      "tomate_id": "T021",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "98111E",
+        "084D21"
+      ]
+    },
+    {
+      "tomate_id": "T043",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "C8928D",
+        "3D6CE4",
+        "DDBE9F"
+      ]
+    },
+    {
+      "tomate_id": "T075",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "2404B9",
+        "9D2658"
+      ]
+    },
+    {
+      "tomate_id": "T014",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "EC5853",
+        "E78D09",
+        "57DDE3"
+      ]
+    },
+    {
+      "tomate_id": "T058",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "691BF1",
+        "D82120",
+        "F3932C"
+      ]
+    },
+    {
+      "tomate_id": "T040",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "96CCCF",
+        "7C5D1F",
+        "F5E0F1"
+      ]
+    },
+    {
+      "tomate_id": "T059",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "56D861",
+        "736ACF"
+      ]
+    },
+    {
+      "tomate_id": "T020",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "860CEC",
+        "875B39"
+      ]
+    },
+    {
+      "tomate_id": "T073",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "B34384",
+        "C9267D",
+        "0349DD"
+      ]
+    },
+    {
+      "tomate_id": "T037",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "DC758E",
+        "8DA53B",
+        "952463"
+      ]
+    },
+    {
+      "tomate_id": "T081",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 2"
+      ],
+      "codigos": [
+        "A460F4",
+        "1A10FF"
+      ]
+    },
+    {
+      "tomate_id": "T051",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "25D831",
+        "44FB1C"
+      ]
+    },
+    {
+      "tomate_id": "T057",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "855D55",
+        "FE4FEA"
+      ]
+    },
+    {
+      "tomate_id": "T076",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 2",
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "70A626",
+        "4FE0FB",
+        "A335E4"
+      ]
+    },
+    {
+      "tomate_id": "T016",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "EBC86E",
+        "43A91E",
+        "6E3937"
+      ]
+    },
+    {
+      "tomate_id": "T077",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "C60F28",
+        "B5BB94"
+      ]
+    },
+    {
+      "tomate_id": "T044",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "AAED40",
+        "D49D2E",
+        "E847F1"
+      ]
+    },
+    {
+      "tomate_id": "T006",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "7943F4",
+        "CDD876"
+      ]
+    },
+    {
+      "tomate_id": "T050",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 2",
+        "madurez baja en la ronda 3",
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "A35D57",
+        "1F4AA7",
+        "36805D"
+      ]
+    },
+    {
+      "tomate_id": "T063",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 2",
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "FD0BAF",
+        "C54FD2",
+        "2C553A"
+      ]
+    },
+    {
+      "tomate_id": "T064",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 2"
+      ],
+      "codigos": [
+        "B3E1EE",
+        "59C75D",
+        "CB6959"
+      ]
+    },
+    {
+      "tomate_id": "T053",
+      "tipo": "control",
+      "motivos": [],
+      "codigos": [
+        "A1DAA6",
+        "2D1527",
+        "C8E089"
+      ]
+    },
+    {
+      "tomate_id": "T022",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "C1DFE4",
+        "4197A8",
+        "E1DEFA"
+      ]
+    },
+    {
+      "tomate_id": "T035",
+      "tipo": "contradictorio",
+      "motivos": [
+        "madurez baja en la ronda 3"
+      ],
+      "codigos": [
+        "3CA048",
+        "6E2B1F",
+        "5F24AA"
+      ]
+    },
+    {
+      "tomate_id": "T030",
+      "tipo": "contradictorio",
+      "motivos": [
+        "defecto baja en la ronda 3"
+      ],
+      "codigos": [
+        "AD5F39",
+        "2ADD37"
+      ]
+    }
+  ],
+  "etiquetas_antes": {
+    "0349DD": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "084D21": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "0DEE24": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "1A10FF": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "1CA59D": {
+      "madurez": 1,
+      "defecto": 1
+    },
+    "1F4AA7": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "2404B9": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "25D831": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "2ADD37": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "2C553A": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "2C6E66": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "2D1527": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "35B87C": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "36805D": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "3CA048": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "3D6CE4": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "4197A8": {
+      "madurez": 3,
+      "defecto": 2
+    },
+    "43A91E": {
+      "madurez": 3,
+      "defecto": 2
+    },
+    "44FB1C": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "4848B6": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "4FE0FB": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "56D861": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "57DDE3": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "59C75D": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "5B97FA": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "5F24AA": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "5F2F4D": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "5FEBC4": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "675B8D": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "691BF1": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "69F59F": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "6E2B1F": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "6E3937": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "70A626": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "7251CB": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "736ACF": {
+      "madurez": 4,
+      "defecto": 2
+    },
+    "7943F4": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "7C5D1F": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "7FABE1": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "802845": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "855D55": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "860CEC": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "875B39": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "897E23": {
+      "madurez": 1,
+      "defecto": 0
+    },
+    "8A2589": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "8DA53B": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "91A373": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "952463": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "96CCCF": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "98111E": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "9D2658": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "A1DAA6": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "A335E4": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "A34665": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "A35D57": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "A460F4": {
+      "madurez": 3,
+      "defecto": 2
+    },
+    "AAED40": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "AD5F39": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "B26FC1": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "B341C3": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "B34384": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "B3E1EE": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "B5BB94": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "C1DFE4": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "C54FD2": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "C60F28": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "C660E0": {
+      "madurez": 3,
+      "defecto": 2
+    },
+    "C8928D": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "C8E089": {
+      "madurez": 3,
+      "defecto": 2
+    },
+    "C9267D": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "CB6959": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "CDD876": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "D421A6": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "D49D2E": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "D5915F": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "D82120": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "DC758E": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "DDBE9F": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "E1DEFA": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "E74513": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "E78D09": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "E7BEC8": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "E847F1": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "EB6712": {
+      "madurez": 2,
+      "defecto": 0
+    },
+    "EBC86E": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "EC5853": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "EC6E49": {
+      "madurez": 3,
+      "defecto": 2
+    },
+    "EE6FFC": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "F3932C": {
+      "madurez": 3,
+      "defecto": 0
+    },
+    "F5E0F1": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "F6DB54": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "F702B6": {
+      "madurez": 2,
+      "defecto": 1
+    },
+    "FA7CB3": {
+      "madurez": 2,
+      "defecto": 2
+    },
+    "FD0BAF": {
+      "madurez": 3,
+      "defecto": 1
+    },
+    "FE4FEA": {
+      "madurez": 2,
+      "defecto": 1
+    }
+  }
+}

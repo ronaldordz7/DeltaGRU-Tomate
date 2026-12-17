@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deltagru-tomate"
+version = "0.1.0"
+description = "Modelo temporal basado en cambios visuales longitudinales para predecir la calidad externa del tomate (Tesis UPAO 2026)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Fernandez Muguerza, Andy Lee" },
+  { name = "Rodriguez Acevedo, Emerson Ronaldo" },
+]
+dependencies = [
+  "torch>=2.7",
+  "torchvision>=0.22",
+  "timm>=1.0",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "pyyaml",
+  "matplotlib",
+  "pillow",
+  "tqdm",
+  "reportlab>=4",   # PDF de los anexos y del reporte de validación (spec 001, research R1)
+]
+
+[project.optional-dependencies]
+# Segmentación del tomate (SAM 3 / YOLO) mediante Ultralytics
+segment = ["ultralytics>=8.3.237"]
+# Descarga de datasets públicos desde Hugging Face
+public = ["datasets", "huggingface_hub"]
+dev = ["pytest", "pypdf"]   # pypdf: los tests leen el texto de los PDF (spec 001, SC-003)
+
+[project.scripts]
+tomate = "tomate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

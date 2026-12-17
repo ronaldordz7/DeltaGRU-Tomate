@@ -1,0 +1,813 @@
+{
+  "fecha_corte": "2026-12-16",
+  "apto_para_entrenar": true,
+  "n_imagenes": 449,
+  "n_tomates": 81,
+  "n_capturas": 205,
+  "capturas_sin_etiqueta": 0,
+  "n_errores": 0,
+  "n_advertencias": 87,
+  "muestras_utiles": 49,
+  "muestras_perdidas": 12,
+  "tomates_sin_muestras": 31,
+  "categorias": {
+    "optima": 96,
+    "usar_pronto": 109
+  },
+  "hallazgos_por_codigo": {
+    "advertencia:CAPTURAS_FALTANTES": 12,
+    "advertencia:IMAGEN_EXCLUIDA": 42,
+    "advertencia:INGRESO_SIN_CAPTURA": 30,
+    "advertencia:VISTA_UNICA": 3
+  },
+  "datos": {
+    "manifest": "data/manifest.csv",
+    "tomatoes": "data/tomatoes.csv",
+    "raw_dir": "data/raw"
+  },
+  "hallazgos": [
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T002: T002/T002_A_20261214-0118.jpg (fila 10) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T002",
+      "archivo": "T002/T002_A_20261214-0118.jpg",
+      "fila": 10,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T006: T006/T006_A_20261214-0118.jpg (fila 33) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T006",
+      "archivo": "T006/T006_A_20261214-0118.jpg",
+      "fila": 33,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T008: T008/T008_A_20261212-2059.jpg (fila 42) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T008",
+      "archivo": "T008/T008_A_20261212-2059.jpg",
+      "fila": 42,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T009: T009/T009_A_20261212-2100.jpg (fila 47) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T009",
+      "archivo": "T009/T009_A_20261212-2100.jpg",
+      "fila": 47,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T010: T010/T010_A_20261214-0119.jpg (fila 54) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T010",
+      "archivo": "T010/T010_A_20261214-0119.jpg",
+      "fila": 54,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T012: T012/T012_A_20261214-0119.jpg (fila 65) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T012",
+      "archivo": "T012/T012_A_20261214-0119.jpg",
+      "fila": 65,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T013: T013/T013_A_20261214-0117.jpg (fila 70) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T013",
+      "archivo": "T013/T013_A_20261214-0117.jpg",
+      "fila": 70,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T018: T018/T018_A_20261212-2103.jpg (fila 95) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T018",
+      "archivo": "T018/T018_A_20261212-2103.jpg",
+      "fila": 95,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T020: T020/T020_A_20261214-0155.jpg (fila 108) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T020",
+      "archivo": "T020/T020_A_20261214-0155.jpg",
+      "fila": 108,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T021: T021/T021_A_20261214-0118.jpg (fila 113) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T021",
+      "archivo": "T021/T021_A_20261214-0118.jpg",
+      "fila": 113,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T023: T023/T023_A_20261212-2105.jpg (fila 122) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T023",
+      "archivo": "T023/T023_A_20261212-2105.jpg",
+      "fila": 122,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T023: T023/T023_A_20261214-0118.jpg (fila 123) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T023",
+      "archivo": "T023/T023_A_20261214-0118.jpg",
+      "fila": 123,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T023: T023/T023_A_20261216-0251.jpg (fila 124) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T023",
+      "archivo": "T023/T023_A_20261216-0251.jpg",
+      "fila": 124,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T023: T023/T023_B_20261216-0251.jpg (fila 125) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T023",
+      "archivo": "T023/T023_B_20261216-0251.jpg",
+      "fila": 125,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T027: T027/T027_A_20261214-0155.jpg (fila 146) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T027",
+      "archivo": "T027/T027_A_20261214-0155.jpg",
+      "fila": 146,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T030: T030/T030_A_20261214-0155.jpg (fila 163) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T030",
+      "archivo": "T030/T030_A_20261214-0155.jpg",
+      "fila": 163,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T032: T032/T032_A_20261212-2110.jpg (fila 166) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T032",
+      "archivo": "T032/T032_A_20261212-2110.jpg",
+      "fila": 166,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T032: T032/T032_B_20261212-2112.jpg (fila 167) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T032",
+      "archivo": "T032/T032_B_20261212-2112.jpg",
+      "fila": 167,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T042: T042/T042_A_20261214-0118.jpg (fila 225) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T042",
+      "archivo": "T042/T042_A_20261214-0118.jpg",
+      "fila": 225,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T051: T051/T051_A_20261212-2121.jpg (fila 276) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T051",
+      "archivo": "T051/T051_A_20261212-2121.jpg",
+      "fila": 276,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T055: T055/T055_A_20261212-2124.jpg (fila 299) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T055",
+      "archivo": "T055/T055_A_20261212-2124.jpg",
+      "fila": 299,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T055: T055/T055_B_20261212-2125.jpg (fila 300) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T055",
+      "archivo": "T055/T055_B_20261212-2125.jpg",
+      "fila": 300,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T055: T055/T055_A_20261214-0118.jpg (fila 301) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T055",
+      "archivo": "T055/T055_A_20261214-0118.jpg",
+      "fila": 301,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T055: T055/T055_B_20261214-0118.jpg (fila 302) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T055",
+      "archivo": "T055/T055_B_20261214-0118.jpg",
+      "fila": 302,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T057: T057/T057_A_20261212-2126.jpg (fila 311) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T057",
+      "archivo": "T057/T057_A_20261212-2126.jpg",
+      "fila": 311,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T057: T057/T057_B_20261212-2126.jpg (fila 312) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T057",
+      "archivo": "T057/T057_B_20261212-2126.jpg",
+      "fila": 312,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T059: T059/T059_A_20261214-0118.jpg (fila 325) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T059",
+      "archivo": "T059/T059_A_20261214-0118.jpg",
+      "fila": 325,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T062: T062/T062_A_20261214-0119.jpg (fila 334) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T062",
+      "archivo": "T062/T062_A_20261214-0119.jpg",
+      "fila": 334,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T062: T062/T062_B_20261214-0119.jpg (fila 335) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T062",
+      "archivo": "T062/T062_B_20261214-0119.jpg",
+      "fila": 335,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T065: T065/T065_A_20261212-2129.jpg (fila 350) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T065",
+      "archivo": "T065/T065_A_20261212-2129.jpg",
+      "fila": 350,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T065: T065/T065_A_20261214-0118.jpg (fila 351) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T065",
+      "archivo": "T065/T065_A_20261214-0118.jpg",
+      "fila": 351,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T065: T065/T065_B_20261214-0118.jpg (fila 352) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T065",
+      "archivo": "T065/T065_B_20261214-0118.jpg",
+      "fila": 352,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T067: T067/T067_A_20261212-2129.jpg (fila 355) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T067",
+      "archivo": "T067/T067_A_20261212-2129.jpg",
+      "fila": 355,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T068: T068/T068_A_20261212-2129.jpg (fila 360) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T068",
+      "archivo": "T068/T068_A_20261212-2129.jpg",
+      "fila": 360,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T068: T068/T068_A_20261216-0252.jpg (fila 363) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T068",
+      "archivo": "T068/T068_A_20261216-0252.jpg",
+      "fila": 363,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T072: T072/T072_A_20261214-0119.jpg (fila 384) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T072",
+      "archivo": "T072/T072_A_20261214-0119.jpg",
+      "fila": 384,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T074: T074/T074_A_20261212-2133.jpg (fila 392) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T074",
+      "archivo": "T074/T074_A_20261212-2133.jpg",
+      "fila": 392,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T074: T074/T074_B_20261212-2133.jpg (fila 393) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T074",
+      "archivo": "T074/T074_B_20261212-2133.jpg",
+      "fila": 393,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T075: T075/T075_A_20261212-2133.jpg (fila 398) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T075",
+      "archivo": "T075/T075_A_20261212-2133.jpg",
+      "fila": 398,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T077: T077/T077_A_20261212-2134.jpg (fila 409) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T077",
+      "archivo": "T077/T077_A_20261212-2134.jpg",
+      "fila": 409,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T077: T077/T077_B_20261212-2134.jpg (fila 410) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T077",
+      "archivo": "T077/T077_B_20261212-2134.jpg",
+      "fila": 410,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "IMAGEN_EXCLUIDA",
+      "mensaje": "Tomate T080: T080/T080_A_20261212-2135.jpg (fila 427) se marcó como imagen no válida; se excluye.",
+      "tomate_id": "T080",
+      "archivo": "T080/T080_A_20261212-2135.jpg",
+      "fila": 427,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T002: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T002",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T006: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T006",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T008: la primera foto (2026-12-14 01:55) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T008",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T008: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T008",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T009: la primera foto (2026-12-14 01:19) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T009",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T009: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T009",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T010: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T010",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T012: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T012",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T013: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T013",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T018: la primera foto (2026-12-14 01:18) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T018",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T018: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T018",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T020: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T020",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T021: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T021",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T027: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T027",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T030: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T030",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T032: la primera foto (2026-12-14 01:18) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T032",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T032: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T032",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "VISTA_UNICA",
+      "mensaje": "Tomate T033, captura 1: falta la vista B; se usa T033/T033_A_20261214-0118.jpg para las dos vistas.",
+      "tomate_id": "T033",
+      "archivo": "T033/T033_A_20261214-0118.jpg",
+      "fila": 174,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T042: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T042",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T051: la primera foto (2026-12-14 01:18) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T051",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T051: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T051",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T055: la primera foto (2026-12-16 02:52) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T055",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T055: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T055",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T057: la primera foto (2026-12-14 01:18) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T057",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T057: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T057",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T059: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T059",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T062: la primera foto (2026-12-16 02:52) no es del día de ingreso (2026-12-14); falta la captura de ingreso z₀.",
+      "tomate_id": "T062",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T062: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T062",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T065: la primera foto (2026-12-16 02:52) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T065",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T065: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T065",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T067: la primera foto (2026-12-14 01:18) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T067",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T067: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T067",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T068: la primera foto (2026-12-14 01:18) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T068",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T068: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T068",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "VISTA_UNICA",
+      "mensaje": "Tomate T072, captura 2: falta la vista B; se usa T072/T072_A_20261216-0252.jpg para las dos vistas.",
+      "tomate_id": "T072",
+      "archivo": "T072/T072_A_20261216-0252.jpg",
+      "fila": 385,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "CAPTURAS_FALTANTES",
+      "mensaje": "Tomate T072: falta la captura k = 1; se excluyen las ventanas que la incluyen.",
+      "tomate_id": "T072",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T074: la primera foto (2026-12-14 01:19) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T074",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T074: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T074",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T075: la primera foto (2026-12-14 01:19) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T075",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T075: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T075",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T077: la primera foto (2026-12-14 01:19) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T077",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T077: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T077",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T080: la primera foto (2026-12-14 01:19) no es del día de ingreso (2026-12-12); falta la captura de ingreso z₀.",
+      "tomate_id": "T080",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "INGRESO_SIN_CAPTURA",
+      "mensaje": "Tomate T080: no tiene una captura de ingreso válida (k = 0, vistas A y B).",
+      "tomate_id": "T080",
+      "archivo": null,
+      "fila": null,
+      "tabla": "manifest.csv"
+    },
+    {
+      "severidad": "advertencia",
+      "codigo": "VISTA_UNICA",
+      "mensaje": "Tomate T084, captura 0: falta la vista B; se usa T084/T084_A_20261212-2135.jpg para las dos vistas.",
+      "tomate_id": "T084",
+      "archivo": "T084/T084_A_20261212-2135.jpg",
+      "fila": 446,
+      "tabla": "manifest.csv"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9825070404237316,
+    "val_f1_macro": 0.41558441558441556
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.2239501437833231,
+    "val_f1_macro": 0.3076923076923077
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1.0398163795471191,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.7025907501097648,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.5631020963191986,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.5253859950650123,
+    "val_f1_macro": 0.35714285714285715
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.3433790966387718,
+    "val_f1_macro": 0.35714285714285715
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.269102729135944,
+    "val_f1_macro": 0.35714285714285715
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.24580204486846924,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.2162775671289813,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.22137561921150453,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.2004528449427697,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.1491484002720925,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.19548219971118436,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.18887477199877462,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.1149839588230656,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.11551834931296687,
+    "val_f1_macro": 0.4375
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.09806645517387698,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.10017737457829137,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.07118340413416585,
+    "val_f1_macro": 0.4
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.06830001069653419,
+    "val_f1_macro": 0.4
+  }
+]

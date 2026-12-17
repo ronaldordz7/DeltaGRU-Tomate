@@ -1,0 +1,127 @@
+# Configuración por defecto. Cada valor está ligado a la tesis (Tabla 9 y sección 5.7).
+# Cualquier valor se puede cambiar por línea de comandos:  --set train.max_epochs=20
+
+run_name: los_betos            # carpeta de salida: outputs/<run_name>/
+seed: 0
+
+paths:
+  raw_dir: data/raw                       # fotos originales (cámaras A y B)
+  manifest: data/manifest.csv             # una fila por imagen
+  tomatoes: data/tomatoes.csv             # una fila por tomate
+  crops_dir: data/crops                   # recortes generados por `tomate segment`
+  public_dir: data/public                 # datasets públicos de tomate (formato carpeta/clase)
+  outputs_dir: outputs
+
+data:
+  classes: [optima, uso_prioritario, no_apta]   # orden = índice 0, 1, 2 (ordinal)
+  capture_interval_h: 24                  # capturas cada 24 h
+  tolerance_h: 2                          # ±2 h (supuesto b, sección 4.1)
+  capture_index: horas                    # horas: k = round(h/24) (protocolo) | ronda: k = n.º de ronda (lote piloto)
+  single_view: false                      # true: una captura con una sola vista usa esa vista para A y B
+  require_entry: true                     # false: tomate sin captura de ingreso = advertencia (no error)
+  window: 3                               # t−48, t−24, t
+  horizon: 1                              # predicción a t+24 (1 captura después)
+  censored_strategy: estimate             # días restantes de tomates usados antes de deteriorarse: estimate | mask
+  split: { train: 0.70, val: 0.15, test: 0.15 }   # partición POR TOMATE
+
+segment:
+  method: sam3                            # sam3 | yolo | saturation | none
+  sam3_weights: weights/sam3.pt
+  yolo_weights: weights/tomato_yolo_seg.pt
+  text_prompt: tomato
+  margin: 0.10                            # margen alrededor de la caja del tomate
+  background: gray                        # keep | gray  (gris neutro fuera de la máscara)
+  image_size: 224
+
+backbone:
+  name: efficientnet_b0                   # timm
+  pretrained: true                        # ImageNet
+  tomato_checkpoint: weights/backbone_tomato.pt   # salida de `tomate pretrain-public` (si existe se usa)
+  feat_dim: 1280
+  trainable_blocks: 2                     # se descongelan los 2 últimos bloques
+  finetune:                               # ajuste con imágenes individuales de Los Betos
+    lr: 1.0e-4
+    batch_size: 32
+    max_epochs: 30
+    patience: 6
+
+public_pretrain:                          # Etapa A: ImageNet → tomates públicos
+  lr: 1.0e-4
+  batch_size: 32
+  max_epochs: 15
+  patience: 4
+  val_fraction: 0.15
+
+temporal:
+  fusion_dim: 128                         # d = 128 (proyección de 2560)
+  gru_hidden: 64
+  gru_layers: 1
+  dropout: 0.3
+
+train:
+  models: [M0, M1]
+  seeds: [0, 1, 2, 3, 4]                  # al menos 5 semillas
+  batch_size: 16
+  max_epochs: 50
+  patience: 10                            # detención temprana según F1-macro de validación
+  lr_backbone: 1.0e-4
+  lr_head: 1.0e-3
+  lambda_reg: 1.0                         # λ de la pérdida L1 de días restantes
+  class_weighted_ce: true
+  freeze_backbone: true                   # true: usa características precalculadas (rápido); false: ajuste conjunto
+  num_workers: 4
+  amp: true
+
+eval:
+  bootstrap_iters: 10000
+  ci: 0.95
+  revisar:                                # opción «revisar»: el modelo responde solo si su confianza ≥ umbral
+    umbral: 0.65                          # punto fijo de la curva; se eligió MIRANDO la prueba del piloto v3 (exploratorio)
+    umbrales: [0.5, 0.55, 0.6, 0.65, 0.7, 0.75]   # curva cobertura-acierto
+    cobertura_min: 0.5                    # en cv: cada pliegue elige su umbral en VALIDACIÓN (máx. F1 con cobertura ≥ esto)
+
+fefo:
+  enabled: true
+
+ingest:                                   # organización y etiquetado de las fotos
+  entrada_dir: data/entrada               # exportaciones de las páginas de etiquetado (CSV)
+  work_dir: data/organizacion             # inventario.csv, hojas de contacto, correspondencia
+  labeling_dir: data/etiquetado           # páginas de etiquetado y CSV de los evaluadores
+  views_order: [A, B]                     # A = vista frontal, B = vista posterior
+  id_prefix: T                            # T001, T002, …
+  id_digits: 3
+  compressed_max_side: 1600               # sin EXIF y lado mayor ≤ este valor -> advertencia de baja resolución
+  thumb_size: 200                         # miniaturas de las hojas de contacto (px)
+  label_seed: 0                           # semilla del orden aleatorio del etiquetado ciego
+  label_hide_ink: true                    # tapa la tinta azul (número del tomate) en las copias para etiquetar
+
+relabel:                                  # reetiquetado por madurez + defectos (docs/07_guia_etiquetado.md)
+  repeticion: 0.15                        # fracción de capturas repetidas sin aviso (κ intra-evaluador)
+  distancia_min: 40                       # la repetición aparece al menos 40 capturas después
+  madurez_uso_prioritario: 4              # madurez desde la que la clase es «uso prioritario» (4 = sobremaduro)
+  semilla: 7
+  color:                                  # sugerencia de madurez (prelabel.py): umbrales aproximados
+    a_color: 5.0                          # a* (CIELAB) desde el que un píxel deja de ser verde
+    hue_rojo: 50.0                        # ángulo de tono h_ab por debajo del cual el píxel es rojo
+    frac_color_min: 0.60                  # < 60 % de superficie coloreada -> madurez 1
+    frac_rojo_firme: 0.70                 # ≥ 70 % de superficie roja -> madurez 3, si no 2
+  defecto:                                # sugerencia de defecto: P(podrido) del extractor público
+    leve: 0.60
+    grave: 0.95
+
+digits:                                   # lector del número escrito al pie del tomate (digits.py)
+  weights: weights/digitos.pt
+  mnist_dir: data/public/mnist
+  umbral: 0.8                             # confianza mínima para aceptar una lectura sin revisarla
+  max_numero: 999
+
+eda:                                      # comprensión de los datos (spec 001, research R8)
+  min_class_fraction: 0.10                # alerta CLASE_MINORITARIA por debajo de esta fracción
+  min_kappa: 0.61                         # alerta KAPPA_BAJO (Landis y Koch, 1977: acuerdo sustancial)
+  max_excluded_fraction: 0.20             # alerta EXCLUSION_ALTA
+  target_tomatoes: 85                     # meta (Tabla 4: ~1200 imágenes / 2 vistas / ~7 días)
+  target_images: 1200                     # meta (Tabla 4)
+  gallery_trajectories: 3
+  gallery_per_class: 6
+  public_class_map: {}                    # p. ej. {fresh: optima, rotten: no_apta}
+  dpi: 300

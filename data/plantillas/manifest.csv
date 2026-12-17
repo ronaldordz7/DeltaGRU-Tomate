@@ -1,0 +1,5 @@
+tomate_id,fecha_hora,vista,archivo,etiqueta_ev1,etiqueta_ev2,etiqueta
+T001,2026-08-14 09:05,A,T001/T001_A_20260814-0905.jpg,optima,optima,optima
+T001,2026-08-14 09:06,B,T001/T001_B_20260814-0906.jpg,optima,optima,optima
+T001,2026-08-15 08:58,A,T001/T001_A_20260815-0858.jpg,optima,uso_prioritario,optima
+T001,2026-08-15 08:59,B,T001/T001_B_20260815-0859.jpg,optima,uso_prioritario,optima
